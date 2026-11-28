@@ -1,0 +1,19 @@
+[
+ {
+  "id": "tagesschau:8630d8133d6c6c02",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-11-28",
+  "firstSeen": "2026-11-28T23:41:52+02:00",
+  "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+  "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
+  "summary": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ }
+]
