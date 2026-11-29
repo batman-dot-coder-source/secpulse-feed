@@ -15,5 +15,39 @@
   "flags": [
    "venaja"
   ]
+ },
+ {
+  "id": "err:299bdaabd721c483",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-11-29",
+  "firstSeen": "2026-11-29T17:41:52+02:00",
+  "title": "Traffic increases at Estonia's southeastern border crossings before closure",
+  "url": "https://news.err.ee/1610210431/traffic-increases-at-estonia-s-southeastern-border-crossings-before-closure",
+  "summary": "The number of people crossing the land borders into Russia in southeastern Estonia has risen 20–30 percent ahead of their closure on December 1, but the overall situation at the border remains stable and calm, the Police and Border Guard Board (PPA) has said.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "tagesschau:5066efbb5e939820",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-11-29",
+  "firstSeen": "2026-11-29T17:41:52+02:00",
+  "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+  "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
+  "summary": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
  }
 ]
