@@ -1,0 +1,19 @@
+[
+ {
+  "id": "err:e72d9d7b5872777c",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-11-29",
+  "firstSeen": "2026-11-29T11:40:52+02:00",
+  "title": "Expert: US hopes to reach peace deal faster by praising Putin",
+  "url": "https://news.err.ee/1610210335/expert-us-hopes-to-reach-peace-deal-faster-by-praising-putin",
+  "summary": "Washington is trying to reach a peace agreement by praising the Russian leader and putting pressure on Ukraine, Estonian experts have said. However, U.S. influence over Kyiv has decreased.",
+  "categoryHints": [
+   "informaatio"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ }
+]
