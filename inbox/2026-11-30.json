@@ -1,0 +1,187 @@
+[
+ {
+  "id": "supo:5c8f155afa397b4a",
+  "source": "supo",
+  "sourceName": "Supo",
+  "official": true,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Tutkijat pääsevät tutustumaan Tiitisen listaan",
+  "url": "https://supo.fi/-/tutkijat-paasevat-tutustumaan-tiitisen-listaan",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "abw:ff99d5ca55af4e36",
+  "source": "abw",
+  "sourceName": "ABW",
+  "official": true,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Rosyjskie służby płacą za prowokacje w Polsce. ABW ujawnia mechanizm i zatrzymuje wykonawców",
+  "url": "https://www.abw.gov.pl/pl/aktualnosci/2854,Rosyjskie-sluzby-placa-za-prowokacje-w-Polsce-ABW-ujawnia-mechanizm-i-zatrzymuje.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:dc762176ac053687",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-11-27",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
+  "url": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:671c032ea3174459",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "How we protected the UK and space in October 2026",
+  "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+  "summary": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:4c7891f1e879299c",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs",
+  "url": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs",
+  "summary": "Partnership between MOD and Bridgepoint Group to help scale innovative British companies and drive growth.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "yle:905585cae04dfcb0",
+  "source": "yle",
+  "sourceName": "Yle",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Finnairin Kuopion lento jouduttiin vetämään ylös GPS-häirinnän vuoksi – yhtiö kertoo häirinnän olevan arkipäivää",
+  "url": "https://yle.fi/a/74-20259780?origin=rss",
+  "summary": "Finnairin lentäjät raportoivat keskimäärin noin 200 GPS-häirintätapausta joka kuukausi.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "yle-news:91f417399d2ad6de",
+  "source": "yle-news",
+  "sourceName": "Yle News",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Russia says drones shot down near Finland",
+  "url": "https://yle.fi/a/74-20259646?origin=rss",
+  "summary": "The latest interceptions follow a weekend of widespread Ukrainian strikes on Russia.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:5e48f7af7472b32a",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Dirty money finds its way through Revolut – LRT Investigation",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3130239/dirty-money-finds-its-way-through-revolut-lrt-investigation",
+  "summary": "LRT’s Investigation Team has obtained internal Revolut documents, showing that drug money, terrorism financing and profits from prostitution have been channelled via the online bank.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "lrt:fe86f50c2914e196",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Lithuania campaigns to have EU designate Russia’s GRU as terrorist organisation",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3130237/lithuania-campaigns-to-have-eu-designate-russia-s-gru-as-terrorist-organisation",
+  "summary": "Lithuania has submitted a package of legal arguments to the European Commission seeking to have Russia’s military intelligence agency, the GRU, designated as a terrorist organisation, Foreign Minister Kęstutis Budrys said Monday.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:95d82f3eaa0b9e22",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Lithuanian intelligence chief warns defence businesses remain targets of Russia",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3130218/lithuanian-intelligence-chief-warns-defence-businesses-remain-targets-of-russia",
+  "summary": "Lithuania’s growing business involvement in defence and security projects is welcome but will make companies targets for Russia and other hostile countries, State Security Department (VSD) chief Remigijus Bridikis has warned.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:51275ed8f370ba3c",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Former Estonian president on closing border: ‘It’s Putin’s doing’",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3127400/former-estonian-president-on-closing-border-it-s-putin-s-doing",
+  "summary": "Former Estonian President Kersti Kaljulaid is skeptical about the US-led push to revive talks aimed at ending Russia’s war in Ukraine. “Can you call it meaningful negotiations if there are no Europeans?” she questions in an exclusive interview with LRT.lt.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "svt:e5bc43e8e3d54fc9",
+  "source": "svt",
+  "sourceName": "SVT",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:52+02:00",
+  "title": "Efter attacker: Nu stängs estniska gränsen mot Ryssland",
+  "url": "https://www.svt.se/nyheter/utrikes/efter-attacker-nu-stangs-estniska-gransen-mot-ryssland",
+  "summary": "Den första december stänger Estland sin gräns mot Ryssland. Beslutet följer en misstänkt rysk attack mot en estnisk drönartillverkare. Nu anklagar Ryssland esterna för att provocera fram ett krig. – Ryssland har arrangerat flera olika sorters dåd i Europa, menar utrikesminister Margus Tsahkna.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ }
+]
