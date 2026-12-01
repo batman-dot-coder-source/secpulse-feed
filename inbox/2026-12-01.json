@@ -1,0 +1,79 @@
+[
+ {
+  "id": "ukmod:6a52a8ff152c669c",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T05:41:52+02:00",
+  "title": "Major defence investment summit brings total private investment into UK defence this year to £16 billion",
+  "url": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
+  "summary": "More cutting-edge military technology will be available to UK Armed Forces personnel, following the most significant collaboration between UK defence and private finance since the Second World War.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:169eec70388ce3ef",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-11-30",
+  "firstSeen": "2026-12-01T05:41:52+02:00",
+  "title": "Ambitious Cadet Action Plan will grow Cadet Forces and expand opportunities for young people",
+  "url": "https://www.gov.uk/government/news/ambitious-cadet-action-plan-will-grow-cadet-forces-and-expand-opportunities-for-young-people",
+  "summary": "Tens of thousands more young people across the UK will benefit from the life-changing opportunities offered by the Cadet Forces.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "yle:6c1f0d6f3548d59c",
+  "source": "yle",
+  "sourceName": "Yle",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-12-01T05:41:52+02:00",
+  "title": "Britannian pääministeri: Ison kyberhyökkäyksen takana on tekoäly",
+  "url": "https://yle.fi/a/74-20259819?origin=rss",
+  "summary": "Tekoäly on voinut jo nyt ohittaa ihmisen kyvyn hallita sitä, kertoi Britannian pääministeri Andy Burnham.",
+  "categoryHints": [
+   "kyber"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "lsm:fc748bb145e24cfe",
+  "source": "lsm",
+  "sourceName": "LSM",
+  "official": false,
+  "published": "2026-11-30",
+  "firstSeen": "2026-12-01T05:41:52+02:00",
+  "title": "Railway arsonists get prison sentences in Latvia",
+  "url": "https://eng.lsm.lv/article/society/crime/30.11.2026-railway-arsonists-get-prison-sentences-in-latvia.a674118/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "summary": "On November 30, the Rīga City Court sentenced two men to several years’ imprisonment for the malicious arson of railway facilities and for aiding a foreign state in taking action against Latvia, the LETA news agency reported.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "bbc:df9770684ba69cbd",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T05:41:52+02:00",
+  "title": "Estonia's border shutdown with Russia poses dilemma for families",
+  "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+  "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ }
+]
