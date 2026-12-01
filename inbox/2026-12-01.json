@@ -75,5 +75,274 @@
   "flags": [
    "venaja"
   ]
+ },
+ {
+  "id": "ncsc:424842098e8c9132",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncscuk:8335e08d488f22a9",
+  "source": "ncscuk",
+  "sourceName": "NCSC UK",
+  "official": true,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "NCSC statement on recent post-quantum cryptography research",
+  "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+  "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "europol:9776abfee9fd67db",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "19 arrested in EUR 153 million fuel fraud crackdown",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/19-arrested-in-eur-153-million-fuel-fraud-crackdown",
+  "summary": "A major criminal network suspected of defrauding Spain of an estimated EUR 153 million in VAT on the sale of fuel has been targeted in a coordinated operation across four European countries. On 18 November 2026, law enforcement authorities in Spain, Bulgaria, Italy and Malta carried out 19 arrests and 28 searches, with the support of Europol and Eurojust.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": []
+ },
+ {
+  "id": "err:40738aeb164cf800",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "EU must lift sanctions to let Ukraine transport grain through Baltics, expert says",
+  "url": "https://news.err.ee/1610212312/eu-must-lift-sanctions-to-let-ukraine-transport-grain-through-baltics-expert-says",
+  "summary": "Transit and economic expert Raivo Vare said Ukraine's idea to export grain via Belarus and the Baltic states would require the European Union to lift its sanctions against Minsk. He said the U.S. could be behind the plan.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "valtiot"
+  ]
+ },
+ {
+  "id": "err:d820542a38733bb8",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Chancellor of justice: Closure of border crossing points excessively restricts constitutional rights",
+  "url": "https://news.err.ee/1610212186/chancellor-of-justice-closure-of-border-crossing-points-excessively-restricts-constitutional-rights",
+  "summary": "The government's decision to close the border crossing points between Estonia and Russia excessively infringes upon the constitutional rights of Estonian citizens and is also at odds with European Union legislation applicable to Estonia, according to the chancellor of justice.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:dc683f130b7eeebf",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Ambassador: Armenia is clearly moving away from Russia's sphere of influence",
+  "url": "https://news.err.ee/1610211871/ambassador-armenia-is-clearly-moving-away-from-russia-s-sphere-of-influence",
+  "summary": "Armenia plans to remove Russian border guards from the country and is seeking partners in the West. However, the government does not want to completely sever relations with Moscow, says Estonian Ambassador Marge Mardisalu-Kahar.",
+  "categoryHints": [
+   "maahantulo",
+   "informaatio"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:8f49d59466570863",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Estonia closes land border crossing points with Russia",
+  "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
+  "summary": "Estonia closed its land border crossing points with Russia on December 1 for at least six months, with ministers saying the gates would only reopen once \"the threat is gone.\"",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lsm:1e8cf3899d0d45bb",
+  "source": "lsm",
+  "sourceName": "LSM",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Rinkēvičs declines to say whether Latvia should close border with Russia",
+  "url": "https://eng.lsm.lv/article/politics/president/01.12.2026-rinkevics-declines-to-say-whether-latvia-should-close-border-with-russia.a674251/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "summary": "Latvian President Edgars Rinkēvičs was in Estonia on December 1st, as that country closed its border with Russia.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:68a5d2eb6bea78d3",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Russian FSB officer sentenced in absentia to seven years in Lithuania for espionage",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3131224/russian-fsb-officer-sentenced-in-absentia-to-seven-years-in-lithuania-for-espionage",
+  "summary": "A regional court in Klaipėda on Tuesday sentenced Russian Federal Security Service (FSB) officer Piotr Chagin in absentia to seven years in prison for espionage.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:765d44c7b9a78a6d",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Lithuania unlikely to become main transit route after Estonia closes Russian border",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3131120/lithuania-unlikely-to-become-main-transit-route-after-estonia-closes-russian-border",
+  "summary": "Estonia closed its border with Russia for six months on Monday evening following an alleged Russian-organised attempt to sabotage a drone factory. The move may redirect travel flows across the region, although Lithuania’s foreign minister does not believe his country to become a major alternative route.",
+  "categoryHints": [
+   "painostus",
+   "sabotaasi",
+   "maahantulo"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "svt:7e87d62f0c839cc9",
+  "source": "svt",
+  "sourceName": "SVT",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Kustbevakningen kontrollerade rysskopplat fartyg i Oskarshamn",
+  "url": "https://www.svt.se/nyheter/lokalt/smaland/kustbevakningen-kontrollerade-fartyg-med-kopplingar-till-ryssland-i-oskarshamn",
+  "summary": "Kustbevakningen och polisen har under tisdagsförmiddagen genomfört en gränskontroll på ett fartyg som tillhör ett rederi som tidigare utretts för kopplingar till ryska hybrid- och spaningsoperationer. Fartyget, som seglar under karibisk flagg, anlöpte Oskarshamn under morgonen.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "svt:e2895fafce40f2aa",
+  "source": "svt",
+  "sourceName": "SVT",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Nvidia-vd:n efter spionaffären: ”Tror inte jag delgav känslig info”",
+  "url": "https://www.svt.se/nyheter/utrikes/nvidias-vd-jensen-huang-ska-fragas-ut-i-senaten",
+  "summary": "Nvidias vd Jensen Huang ska frågas ut av amerikanska lagstiftare i kongressen under tisdagen. Han har under senaste tiden varit i blåsväder efter en otrohetsaffär med en kinesisk spion. – Jag tror inte att jag någonsin delgav känslig eller konfidentiell information om Nvidia, säger han.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "tagesschau:746814dd87a24611",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Terrorverdacht in Trier: Vorbildlich reagiert, wenig gefunden",
+  "url": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html",
+  "summary": "Nachdem ein 22-jähriger Jordanier einen Anschlag angekündigt hatte, befand sich Trier bis zu dessen Ergreifung im Ausnahmezustand. Der Befund am Tag danach: Es bestand offenbar keine reale Gefahr. Von M. Götschenberg und H. Schmidt.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "tagesschau:d2df7b1070c81232",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
+  "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
+  "summary": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "valtiot"
+  ]
+ },
+ {
+  "id": "tagesschau:299fc36636bdabb3",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+  "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+  "summary": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. Beckmann.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "bbc:c20be8681a26e369",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-01T17:41:43+02:00",
+  "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - we counted over 100 tankers",
+  "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+  "summary": "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
  }
 ]
