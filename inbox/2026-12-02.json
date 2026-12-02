@@ -88,5 +88,246 @@
    "vahva",
    "venaja"
   ]
+ },
+ {
+  "id": "pm:e294a3f3065d4294",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Puolustusvoimat korvaa Learjet-lentokaluston",
+  "url": "https://defmin.fi/-/puolustusvoimat-korvaa-learjet-lentokaluston",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "pm:35552795d5444f1f",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Puolustusministeri Häkkänen työvierailulle Dohaan",
+  "url": "https://defmin.fi/-/puolustusministeri-hakkanen-tyovierailulle-dohaan",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "mil:8b27cdd913596d9a",
+  "source": "mil",
+  "sourceName": "Viron puolustusvoimat",
+  "official": true,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "The Government of the Republic of Estonia has given permission to call up 245 reservists for defence readiness exercise Okas 26-1",
+  "url": "https://mil.ee/en/news/the-government-of-the-republic-of-estonia-has-given-permission-to-call-up-245-reservists-for-defence-readiness-exercise-okas-26-1/",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncscuk:abe3f8fc81d92643",
+  "source": "ncscuk",
+  "sourceName": "NCSC UK",
+  "official": true,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Outsourced IT? Make Cyber Essentials easier",
+  "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+  "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "europol:e012b1747678e3f6",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Two convicted child sexual offenders arrested thanks to EU Most Wanted campaign",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/two-convicted-child-sexual-offenders-arrested-thanks-to-eu-most-wanted-campaign",
+  "summary": "Two fugitives wanted for sexual offences against children have been arrested in France and Poland following information submitted by members of the public through the EU Most Wanted website.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": []
+ },
+ {
+  "id": "yle-news:05de858eed9aa5f3",
+  "source": "yle-news",
+  "sourceName": "Yle News",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Norway to keep border with Russia open",
+  "url": "https://yle.fi/a/74-20260138?origin=rss",
+  "summary": "The route from Finland to Russia via Norway has become more significant since Finland and Estonia closed their borders.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:06e7ef24fd69bb8c",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Former NATO ambassador: Closing the border a long-term sanction, no exceptions",
+  "url": "https://news.err.ee/1610213323/former-nato-ambassador-closing-the-border-a-long-term-sanction-no-exceptions",
+  "summary": "Former Estonian Ambassador to NATO Jüri Luik considers closing the Estonian-Russian border a justified state-imposed sanction that would have a long-term practical impact on Russia.",
+  "categoryHints": [
+   "painostus",
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:05d7093715decef9",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Government Office pushes back against justice chancellor on Russia border closure",
+  "url": "https://news.err.ee/1610212975/government-office-pushes-back-against-justice-chancellor-on-russia-border-closure",
+  "summary": "Estonia's decision to close its land border crossings with Russia drew on police, border guard and security agency findings and specific threat assessments, officials said.",
+  "categoryHints": [
+   "painostus",
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:0e9ffb7739d6b213",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "EDF installs new barriers at Estonia's southeastern border crossings after closure",
+  "url": "https://news.err.ee/1610212969/edf-installs-new-barriers-at-estonia-s-southeastern-border-crossings-after-closure",
+  "summary": "Concrete blocks, dragon's teeth and razor wire were placed at the Russia-facing entrances of the Luhamaa and Koidula border crossing points by the Estonian Defense Forces on Tuesday after they closed for at least six months.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:f1de32f6a18e429a",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Customs agency outlines changes after Estonia closes border with Russia",
+  "url": "https://news.err.ee/1610212333/customs-agency-outlines-changes-after-estonia-closes-border-with-russia",
+  "summary": "The Estonian Tax and Customs Board (MTA) said the closure of Estonia's land border crossings with Russia is reshaping cargo routes and creating new logistical chains. Businesses are being reminded that sanctions on Russia remain in force regardless of how goods are transported.",
+  "categoryHints": [
+   "painostus",
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:406a08a5ee6160fd",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Over 30 Ukrainian drones breached Estonia's airspace in 2026",
+  "url": "https://news.err.ee/1610212750/over-30-ukrainian-drones-breached-estonia-s-airspace-in-2026",
+  "summary": "More than 30 drones have entered Estonia's airspace this year and six have crashed, data shows. However, Minister of Defense Martin Herem believes there is no evidence to suggest Ukraine is deliberately using the airspace to attack Russia.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "lsm:e9b5ec42d3a1b789",
+  "source": "lsm",
+  "sourceName": "LSM",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Latvia will not close Russian border for now",
+  "url": "https://eng.lsm.lv/article/economy/transport/02.12.2026-latvia-will-not-close-russian-border-for-now.a674366/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "summary": "Border control measures on the Latvian-Russian border must be stepped up, but border crossing points should not be closed for the time being, the National Security Council (NDP) agreed on Wednesday, according to Mārtiņš Drēģeris, a spokesperson for the President.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "tagesschau:14ef0b6acebc7a31",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Mutmaßliches Mitglied von Sadisten-Gruppe festgenommen",
+  "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-zugriff-in-herford-mutmassliches-mitglied-von-sadisten-gruppe-festgenommen-100.html",
+  "summary": "Die Bundesanwaltschaft hat im Kreis Herford in Nordrhein-Westfalen ein mutmaßliches Mitglied einer kriminellen und einer terroristischen Vereinigung festnehmen lassen. Die Karlsruher Behörde ordnet beide Gruppen dem sadistischen COM-Netzwerk zu.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "bbc:12bd63bfd03a916a",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+  "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+  "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "bbc:17212ba6346b8fe6",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-01",
+  "firstSeen": "2026-12-02T17:41:42+02:00",
+  "title": "Estonia's border shutdown with Russia poses dilemma for families",
+  "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+  "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
  }
 ]
