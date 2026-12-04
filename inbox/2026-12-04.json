@@ -1,0 +1,253 @@
+[
+ {
+  "id": "pst:6444d99c699dbda3",
+  "source": "pst",
+  "sourceName": "PST",
+  "official": true,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Personer på reise i Russland kan bli utsatt for russisk etterretning",
+  "url": "https://www.pst.no/personer-pa-reise-i-russland-kan-bli-utsatt-for-russisk-etterretning/",
+  "summary": "The post Personer på reise i Russland kan bli utsatt for russisk etterretning appeared first on pst.no .",
+  "categoryHints": [],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "abw:287fa36290631c35",
+  "source": "abw",
+  "sourceName": "ABW",
+  "official": true,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "ABW udaremniła atak. Zatrzymano 14-latka",
+  "url": "https://www.abw.gov.pl/pl/aktualnosci/2859,ABW-udaremnila-atak-Zatrzymano-14-latka.html",
+  "summary": "",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": []
+ },
+ {
+  "id": "pm:868a6d889058d897",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Puolustusministeri Häkkänen: Maanpuolustustahto on korkea ja tuki puolustuspolitiikalle vahvaa",
+  "url": "https://defmin.fi/-/puolustusministeri-hakkanen-maanpuolustustahto-on-korkea-ja-tuki-puolustuspolitiikalle-vahvaa",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:10664efe0cebae21",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-11-30",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Uppdatering från NCSC gällande kvantsäker kryptografi",
+  "url": "https://www.cert.se/2026/12/uppdatering-fran-ncsc-gallande-kvantsakerkryptografi.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:a69eeb06bdb9514a",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "UK jobs and security boost as Norway chooses British helicopters to hunt Russian submarines",
+  "url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines",
+  "summary": "2,000 British jobs will be supported as Norway chooses UK-built helicopters to operate alongside its British-made Type 26 frigates, strengthening the two countries’ ability to hunt Russian submarines and protect the North At…",
+  "categoryHints": [],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "ncscuk:931929c42e41df18",
+  "source": "ncscuk",
+  "sourceName": "NCSC UK",
+  "official": true,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Cryptographic agility: part of your PQC migration",
+  "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+  "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": []
+ },
+ {
+  "id": "europol:5e6dc9d90607e9a4",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "The Council of the EU appoints Mr Jürgen Ebner as new Executive Director of Europol",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/council-of-eu-appoints-mr-jurgen-ebner-new-executive-director-of-europol",
+  "summary": "Today, the Council of the EU appointed Mr Jürgen Ebner as the new Executive Director of Europol. Mr Ebner’s term will start on 16 December 2026. The Executive Director of Europol is appointed for a four-year term, renewable once.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "europol:2a63adbd2108fcfc",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Bulgarian-led Europol taskforce leads to 136 arrests for migrant smuggling across the Eastern Balkans",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/bulgarian-led-europol-taskforce-leads-to-136-arrests-for-migrant-smuggling-across-eastern-balkans",
+  "summary": "The latest actions in the framework of a regional Europol taskforce took place on 24 November 2026, bringing the number of arrests made since its establishment to a total of 136. The taskforce, led by Bulgaria’s General Directorate for Combating Organised Crime, involves authorities from Greece, Romania, Moldova, and Serbia. Among the suspects arrested are 13 High Value Targets alleged to be involved in migrant smuggling activities across the region.",
+  "categoryHints": [
+   "sabotaasi",
+   "maahantulo"
+  ],
+  "flags": []
+ },
+ {
+  "id": "yle:3fddfe2dd5057cee",
+  "source": "yle",
+  "sourceName": "Yle",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Venäjältä varoitus Yhdysvaltojen otettua kiinni venäläistoimittajan",
+  "url": "https://yle.fi/a/74-20260538?origin=rss",
+  "summary": "Yhdysvaltalaisviranomaiset ovat ottaneet kiinni venäläistoimittaja Mihail Akintšenkon Washingtonissa keskiviikkona paikallista aikaa.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:645d59154bf18337",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Estonian diplomat: Kyiv a mix of brutality and business as usual",
+  "url": "https://news.err.ee/1610213914/estonian-diplomat-kyiv-a-mix-of-brutality-and-business-as-usual",
+  "summary": "Peeter Pals, deputy head of mission at the Estonian Embassy in Kyiv, said following an unusually brutal daytime Russian drone attack on the Ukrainian capital that brutality and everyday life continue to coexist in Kyiv.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:ce2346bcf4b85b47",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Eerik-Niiles Kross: Constitution does not require keeping land border crossings open",
+  "url": "https://news.err.ee/1610213251/eerik-niiles-kross-constitution-does-not-require-keeping-land-border-crossings-open",
+  "summary": "Estonia's Constitution does not require the state to keep its land border crossings with Russia open. What it does require is that the state protect the rights of its citizens and safeguard Estonia's independence, constitutional order and public security. The real legal dispute concerns how those obligations should be balanced, writes Eerik-Niiles Kross.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lsm:10fcacaebeb19765",
+  "source": "lsm",
+  "sourceName": "LSM",
+  "official": false,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Saeima to consider imposing tougher 'blood grain' sanctions on Russia",
+  "url": "https://eng.lsm.lv/article/politics/saeima/03.12.2026-saeima-to-consider-imposing-tougher-blood-grain-sanctions-on-russia.a674515/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "summary": "Latvia's parliament, the Saeima, will consider a total ban on so-called 'blood grain' from Russia transiting the country – though whether such a ban will actually be introduced remains to be seen.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "tagesschau:4f4feb772d5dd6c4",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+  "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+  "summary": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "tagesschau:1a629796e2620d04",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
+  "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
+  "summary": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "bbc:4606abf3e669c4b0",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+  "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+  "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "bbc:be5a2107605d4442",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-04T05:42:42+02:00",
+  "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+  "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+  "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ }
+]
