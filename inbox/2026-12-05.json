@@ -1,0 +1,240 @@
+[
+ {
+  "id": "fm:9b0fccfebba6d6d3",
+  "source": "fm",
+  "sourceName": "Försvarsmakten",
+  "official": true,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "Nuvarande inriktning för kvantsäkring ligger fast",
+  "url": "https://www.mynewsdesk.com/se/forsvarsmakten/pressreleases/nuvarande-inriktning-foer-kvantsaekring-ligger-fast-3485897",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:154541a6a7f9465b",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 49/2026",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-492026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "Tällä viikolla kerromme huijauksista, joissa rikolliset kalastelevat korttitietoja hotelli- ja majoitusvarausten nimissä. Lisäksi nostamme esiin marraskuussa havaitun ennätysmäärän Microsoft 365 -tilimurtoja. Kerromme myös, miten rikolliset hyödyntävät tekoälyagentteja tietomurtojen nopeuttamiseen, sekä ARTEX-työkalusta, jota on havaittu käytetyn myös Suomessa. Lisäksi pyydämme palautetta Kyberturvallisuuskeskuksen tilannekuvatuotteista.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:4416c21be46f7b46",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-03",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "NCSC – CERT-SE veckobrev v.49",
+  "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v49.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certpl:077b169d60c185e1",
+  "source": "certpl",
+  "sourceName": "CERT Polska",
+  "official": true,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "Podatność w oprogramowaniu proCertum SmartSign",
+  "url": "https://cert.pl/posts/2026/12/CVE-2026-113585/",
+  "summary": "W oprogramowaniu proCertum SmartSign wykryto podatność typu Improper restriction of XML external entity reference (CVE-2026-113585).",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "europol:928794e50c5269da",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "English Channel migrant smugglers on shore – 12 arrests across France, Germany, Netherlands and the UK",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/english-channel-migrant-smugglers-on-shore-12-arrests-across-france-germany-netherlands-uk",
+  "summary": "A joint investigation, led by the French National (Police aux Frontières OLTIM), and conducted under the framework of a Europol taskforce, resulted in a significant disruption of a migrant smuggling network active along the English Channel. The criminal network, which transports migrants by both boats and lorries, is also believed to have been involved in arms trafficking, money laundering, and attempted murder.",
+  "categoryHints": [
+   "sabotaasi",
+   "maahantulo"
+  ],
+  "flags": []
+ },
+ {
+  "id": "europol:4e26685dda36b080",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "Fake carriers, real losses: organised crime exploits Europe's freight platforms",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/fake-carriers-real-losses-organised-crime-exploits-europes-freight-platforms",
+  "summary": "In the first half of 2026, the Transported Asset Protection Association (TAPA EMEA) received reports of more than 9 000 cargo crime incidents across EU Member States, covering both theft and fraud, with losses exceeding several hundred million euros. Cargo fraud alone caused tens of millions in losses during this period. The impact extends beyond direct victims, disrupting supply chains,...",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "yle:1a95d603a13804a8",
+  "source": "yle",
+  "sourceName": "Yle",
+  "official": false,
+  "published": "2026-12-05",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "NY Times: Tekoälytyökaluja käyttäneet Kiinan hakkerit murtauivat USA:n virastojen järjestelmiin",
+  "url": "https://yle.fi/a/74-20260749?origin=rss",
+  "summary": "Talouslehti Financial Timesin mukaan Anthropicin sekä OpenAI:n tekoälymallit ovat haavoittuvaisia Kiinan ja muiden valtiollisten toimijoiden kyberhyökkäyksille.",
+  "categoryHints": [
+   "kyber"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "err:16e1f50a0a1d464e",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "Opposition critical of Estonia's plan to pay families moving from Russia €10,000",
+  "url": "https://news.err.ee/1610215933/opposition-critical-of-estonia-s-plan-to-pay-families-moving-from-russia-10-000",
+  "summary": "Representatives of opposition parties criticized a plan to provide €10,000 per family to those relocating from Russia to Estonia due to the closure of border crossing points between the two countries.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:8bb52eb0b3c31a4a",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "EDF colonel: No increase in military threat other side of the Russian border",
+  "url": "https://news.err.ee/1610215897/edf-colonel-no-increase-in-military-threat-other-side-of-the-russian-border",
+  "summary": "There are no signs of activity beyond Estonia's eastern border that would indicate an increased military threat to the country, said Col. Aron Kalmus, deputy commander of the EDF Estonian Division.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:efb15f6a92a4ea70",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "At least 60 Narva residents need home help after Russian border closure",
+  "url": "https://news.err.ee/1610214271/at-least-60-narva-residents-need-home-help-after-russian-border-closure",
+  "summary": "Narva City Government is looking to fill the elderly social care gap left by the closure of the border with Russia. Previously, some residents were supported by family who lived across the border.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:407058b304c82e3f",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "Lithuania’s MoD triples funding for NGO projects to combat disinformation",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3134301/lithuania-s-mod-triples-funding-for-ngo-projects-to-combat-disinformation",
+  "summary": "Lithuania’s Ministry of Defence is funding 22 projects run by nongovernmental organisations this year to strengthen public resilience to disinformation, nearly three times the number supported last year.",
+  "categoryHints": [
+   "informaatio"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "lrt:1814552ad763624f",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "Lithuania calms fears as Russia accuses Europe of plotting Kaliningrad ‘blockade’",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3134260/lithuania-calms-fears-as-russia-accuses-europe-of-plotting-kaliningrad-blockade",
+  "summary": "A disinformation campaign is gaining momentum in Russia, centred on a fabricated transcript of a conversation between French President Emmanuel Macron and UK Prime Minister Andy Burnham.",
+  "categoryHints": [
+   "informaatio"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "tagesschau:f148b9d3da18156e",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "tagesschau 20:00 Uhr",
+  "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695408.html",
+  "summary": "Schwerer Unfall in Russlands wichtigstem Forschungszentrum für Atomwaffen, Grüne stecken auf Bundesparteitag zukünftigen Kurs ab, Schwarz-rote Koalition einigt sich auf Nachbesserungen bei der Pflegereform, Gleichstromleitung \"Ultranet\" zwischen Nordrhein-Westfalen und Baden-Württemberg in Betrieb genommen, Offene Fragen nach Aussagen von Nvidia-Chef Huang vor US-Senat wegen mutmaßlicher Spionage-Affäre, 100 Jahre Bauhausgebäude in Dessau, Deutsche Handballerinnen starten mit Sieg in Handball-E…",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "tagesschau:954a44eb85907ef1",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+  "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+  "summary": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "bbc:f04ff4c5b03ae107",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-02",
+  "firstSeen": "2026-12-05T05:40:42+02:00",
+  "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+  "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+  "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "valtiot",
+   "vahva",
+   "venaja"
+  ]
+ }
+]
