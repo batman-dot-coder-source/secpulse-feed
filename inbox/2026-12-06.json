@@ -1,0 +1,64 @@
+[
+ {
+  "id": "pm:83ab373b249033a8",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-06",
+  "firstSeen": "2026-12-06T05:42:12+02:00",
+  "title": "Ylennyksiä kenraalikunnassa 6.12.2026",
+  "url": "https://defmin.fi/-/ylennyksia-kenraalikunnassa-6.12.2026",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "mil:cda1f92df33e2f3b",
+  "source": "mil",
+  "sourceName": "Viron puolustusvoimat",
+  "official": true,
+  "published": "2026-12-05",
+  "firstSeen": "2026-12-06T05:42:12+02:00",
+  "title": "Multinational Exercise PIKNE 2026 Enters to the Field Training Phase",
+  "url": "https://mil.ee/en/news/multinational-exercise-pikne-2026-enters-to-the-field-training-phase/",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "yle:34c123b19b4d65ad",
+  "source": "yle",
+  "sourceName": "Yle",
+  "official": false,
+  "published": "2026-12-06",
+  "firstSeen": "2026-12-06T05:42:12+02:00",
+  "title": "Venäjän drooni iski joulukuusen luokse kerääntyneeseen väkijoukkoon Ukrainassa",
+  "url": "https://yle.fi/a/74-20260816?origin=rss",
+  "summary": "Ilmeisesti Donald Trumpia näpäyttäen Zelenskyi totesi joidenkin kutsuvan venäläisiä ”ystäviksi” samalla, kun nämä suuntaavat aseensa lapsiin.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:4b9767da660b4e72",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-05",
+  "firstSeen": "2026-12-06T05:42:12+02:00",
+  "title": "Baltic states and France agree to boost cooperation against hybrid threats",
+  "url": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats",
+  "summary": "Estonia, Latvia, Lithuania and France have pledged closer cooperation against hostile hybrid threats targeting Europe, including sabotage, cyberattacks and disinformation.",
+  "categoryHints": [
+   "sabotaasi",
+   "informaatio",
+   "kyber"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ }
+]
