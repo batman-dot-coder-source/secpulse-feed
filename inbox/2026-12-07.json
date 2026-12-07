@@ -1,0 +1,66 @@
+[
+ {
+  "id": "ukmod:cd5ea4ea99294578",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-12-06",
+  "firstSeen": "2026-12-07T05:40:12+02:00",
+  "title": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
+  "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+  "summary": "The next generation of Ukrainian military pilots are being trained with specialist RAF support, as the Defence Secretary welcomes President Zelenskyy to RAF Brize Norton today.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:0d6ecfdc9585119c",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-11-21",
+  "firstSeen": "2026-12-07T05:40:12+02:00",
+  "title": "Defence Secretary meets President Zelenskyy and Minister Khmara in Kyiv as UK deepens industrial support for Ukraine",
+  "url": "https://www.gov.uk/government/news/defence-secretary-meets-president-zelenskyy-and-minister-khmara-in-kyiv-as-uk-deepens-industrial-support-for-ukraine",
+  "summary": "Defence Secretary meets President Zelenskyy in Kyiv as new agreements strengthen UK industrial support for Ukraine and expand drone production",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": []
+ },
+ {
+  "id": "yle:006dd11c42524981",
+  "source": "yle",
+  "sourceName": "Yle",
+  "official": false,
+  "published": "2026-12-07",
+  "firstSeen": "2026-12-07T05:40:12+02:00",
+  "title": "Kuubaan lentolehtisiä pudottaneen pienkoneen arvellaan syöksyneen maahan",
+  "url": "https://yle.fi/a/74-20260933?origin=rss",
+  "summary": "Kanadalaislentäjä lensi perjantaina luvatta Kuuban ilmatilaan ja katosi sunnuntaina Etelä-Floridan yllä.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "err:4622ec1b58e28512",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-06",
+  "firstSeen": "2026-12-07T05:40:12+02:00",
+  "title": "Blocking Russia's shadow fleet stops massacres, says French foreign minister",
+  "url": "https://news.err.ee/1610216821/blocking-russia-s-shadow-fleet-stops-massacres-says-french-foreign-minister",
+  "summary": "France's Minister for Europe and Foreign Affairs, Jean-Noël Barrot, visited Estonia's border city Narva on Saturday and stressed the importance of stopping Russia's shadow fleet.",
+  "categoryHints": [
+   "painostus",
+   "maahantulo"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ }
+]
