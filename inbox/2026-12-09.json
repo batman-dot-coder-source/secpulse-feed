@@ -1,0 +1,300 @@
+[
+ {
+  "id": "abw:718f94e144a16e3d",
+  "source": "abw",
+  "sourceName": "ABW",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Chciał szpiegować dla Rosji. ABW rozpoznała jego zamiary i udaremniła współpracę z wywiadem",
+  "url": "https://www.abw.gov.pl/pl/aktualnosci/2860,Chcial-szpiegowac-dla-Rosji-ABW-rozpoznala-jego-zamiary-i-udaremnila-wspolprace-.html",
+  "summary": "",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "pm:ee2032dd067bed01",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Puolustusministeri Häkkänen: Suomelta vahva puolustustarvikeapupaketti Ukrainaan",
+  "url": "https://defmin.fi/-/puolustusministeri-hakkanen-suomelta-vahva-puolustustarvikeapupaketti-ukrainaan",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "pm:d114a09831358b47",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Puolustusministeri Häkkänen veteraanilounaalla: Veteraaniperinteen vaaliminen ylläpitää korkeaa maanpuolustustahtoa",
+  "url": "https://defmin.fi/-/puolustusministeri-hakkanen-veteraanilounaalla-veteraaniperinteen-vaaliminen-yllapitaa-korkeaa-maanpuolustustahtoa",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "fm:28d14db4253be5fa",
+  "source": "fm",
+  "sourceName": "Försvarsmakten",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Svenska Patriot på plats i Polen",
+  "url": "https://www.mynewsdesk.com/se/forsvarsmakten/pressreleases/svenska-patriot-paa-plats-i-polen-3486441",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:3b63fb2ac8c3c178",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "TeamViewer-tuotteissa kriittinen haavoittuvuus",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-42?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "TeamViewer on julkaissut tietoturvapäivitykset TeamViewer-asiakasohjelmien kriittiseen haavoittuvuusketjuun. Haavoittuvuusketjun avulla tunnistautumaton etähyökkääjä voi suorittaa koodia haavoittuvalla laitteella ilman käyttäjän toimia. Kyberturvallisuuskeskus suosittelee päivittämään TeamViewer-asennukset välittömästi tai pysäyttämään TeamViewer-sovellukset ja -palvelut siihen asti, kunnes päivitys on tehty.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:4942e76f7dd05691",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Traficomin Kyberturvallisuuskeskus suosittelee nopeuttamaan siirtymää kvanttiturvalliseen salaukseen",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-suosittelee-nopeuttamaan-siirtymaa-kvanttiturvalliseen-salaukseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "Tekoälyn kehitys lisää tarvetta varautua salausmenetelmien turvallisuuden heikkenemiseen. Traficom suosittelee organisaatioita nopeuttamaan kvanttiturvalliseen salaukseen siirtymisen (PQC-siirtymä) valmisteluja oman riskiarvionsa pohjalta.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:06702bcd3c332e80",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-04",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Kritisk sårbarhet i Microsoft Exchange",
+  "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-ms-exchange.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certpl:8576e02738d77d09",
+  "source": "certpl",
+  "sourceName": "CERT Polska",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Podatność w oprogramowaniu Natec Octopus 2",
+  "url": "https://cert.pl/posts/2026/12/CVE-2026-71412/",
+  "summary": "W urządzeniach Natec Octopus 2 wykryto podatność polegającą na przesyłaniu informacji nieszyfrowanym kanałem (CVE-2026-71412).",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certpl:50f502e1d4d9a137",
+  "source": "certpl",
+  "sourceName": "CERT Polska",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Podatności w oprogramowaniu routera SDMC NME5410_MESH",
+  "url": "https://cert.pl/posts/2026/12/CVE-2026-141248/",
+  "summary": "W oprogramowaniu routera SDMC NME5410_MESH wykryto 4 podatności różnego typu (od CVE-2026-141248 do CVE-2026-141251)",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certpl:651b136b2026cf41",
+  "source": "certpl",
+  "sourceName": "CERT Polska",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Podatności w oprogramowaniu Quick.CMS",
+  "url": "https://cert.pl/posts/2026/12/CVE-2026-40554/",
+  "summary": "W oprogramowaniu Quick.CMS wykryto 2 podatności różnego typu (CVE-2026-40554 oraz CVE-2026-40555)",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:3305d38b2567f8a5",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "National Armaments publishes Early Market Engagement Playbook",
+  "url": "https://www.gov.uk/government/news/national-armaments-publishes-early-market-engagement-playbook",
+  "summary": "The Ministry of Defence (MOD) has published the guide to involve businesses earlier in defence planning.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncscuk:9ece3c5e23a8c037",
+  "source": "ncscuk",
+  "sourceName": "NCSC UK",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+  "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+  "summary": "Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": []
+ },
+ {
+  "id": "euvsdisinfo:dbbca42b9112cb12",
+  "source": "euvsdisinfo",
+  "sourceName": "EUvsDisinfo",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Gathering the lands: five centuries of Russian expansionist ideology",
+  "url": "https://euvsdisinfo.eu/gathering-the-lands-five-centuries-of-russian-expansionist-ideology/",
+  "summary": "Throughout history, Russian rulers have used an arsenal of concepts to justify territorial expansion. The post Gathering the lands: five centuries of Russian expansionist ideology appeared first on EUvsDisinfo .",
+  "categoryHints": [],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:df4dc97378741684",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "KAPO: Russia wants to intimidate Estonian society with Threod Systems info op",
+  "url": "https://news.err.ee/1610219134/kapo-russia-wants-to-intimidate-estonian-society-with-threod-systems-info-op",
+  "summary": "Estonia's Internal Security Service (KAPO) has said Russia is conducting an information operation about the failed attacks on drone maker Threod Systems to try to divide and intimidate Estonian society.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:b07ba29d7111de10",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Acting justice chancellor recommends resident affected by border closure turn to court",
+  "url": "https://news.err.ee/1610218855/acting-justice-chancellor-recommends-resident-affected-by-border-closure-turn-to-court",
+  "summary": "Estonia's acting chancellor of justice, Olari Koppel, has questioned the legality of the government's decision to close the land border with Russia, citing concerns over fundamental rights and compliance with EU law.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "err:b43519036ca554c5",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Estonia deports Russian citizen for first time since border closure",
+  "url": "https://news.err.ee/1610218327/estonia-deports-russian-citizen-for-first-time-since-border-closure",
+  "summary": "The Police and Border Guard Board (PPA) deported a Russian citizen to Russia last Friday after he completed a prison sentence in Estonia.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:3285b30ac6058901",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Lithuania ends military assistance to border guards along Kaliningrad frontier",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3138131/lithuania-ends-military-assistance-to-border-guards-along-kaliningrad-frontier",
+  "summary": "Lithuania has withdrawn military personnel who had been helping border guards patrol the country’s border with Russia, but troops could be redeployed if the security situation changes, Interior Minister Martynas Katelynas said Tuesday.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "tagesschau:0cab16738f8b4db7",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+  "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+  "summary": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "valtiot",
+   "vahva"
+  ]
+ },
+ {
+  "id": "bbc:cc4bb78d821715aa",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-07",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Zelensky warns UK that Russia 'hates you'",
+  "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+  "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "bbc:60bfd66c39da8f1e",
+  "source": "bbc",
+  "sourceName": "BBC Europe",
+  "official": false,
+  "published": "2026-12-07",
+  "firstSeen": "2026-12-09T05:42:12+02:00",
+  "title": "Zelensky comes to UK with 'stark warning' on Russia",
+  "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
+  "summary": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ }
+]
