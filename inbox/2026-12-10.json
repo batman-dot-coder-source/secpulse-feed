@@ -1,0 +1,239 @@
+[
+ {
+  "id": "vdd:bfab8f11f7494494",
+  "source": "vdd",
+  "sourceName": "VDD",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "VDD seeks criminal prosecution against two persons for espionage on behalf of Russia’s GRU",
+  "url": "https://vdd.gov.lv/en/news/press-releases/vdd-seeks-criminal-prosecution-against-two-persons-for-espionage-on-behalf-of-russias-gru",
+  "summary": "",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "pm:993abe09d2dc758b",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Suomalainen kriisinhallinta täyttää 70 vuotta",
+  "url": "https://defmin.fi/-/suomalainen-kriisinhallinta-tayttaa-70-vuotta",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:32315a45089ea689",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Uusi VeraCrypt-salaustuotteen versio 1.26.31 hyväksytty",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/uusi-veracrypt-salaustuotteen-versio-12631-hyvaksytty?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "VeraCrypt-salaustuotteen versio 1.26.31 on arvioitu vaatimustenmukaiseksi suojaamaan kansallisen turvallisuusluokan III (LUOTTAMUKSELLINEN) tiedon luottamuksellisuutta. Kyseiselle versiolle tullaan myöntämään 1.1.2027 alkaen myös hyväksyntä EU RESTRICTED ja NATO RESTRICTED -tietojen luottamuksellisuuden suojaamiseen kansallisissa tietojärjestelmissä.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:bd2119f2ef9a9277",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Kriittinen haavoittuvuus Microsoft .NET Frameworkissa",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-43?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "Microsoft on julkaissut joulukuun tietoturvapäivitysten yhteydessä korjauksen .NET Frameworkin kriittiseen haavoittuvuuteen (CVE-2026-142748, \"NemesIIS\"). Tunnistautumaton hyökkääjä voi suorittaa haluamaansa koodia palvelimella lähettämällä sille yhden muokatun HTTP-pyynnön. Kyberturvallisuuskeskus suosittelee asentamaan päivitykset välittömästi ja aloittamaan internetiin näkyvistä IIS-palvelimista, kuten Exchange-, SharePoint- ja WSUS-palvelimista.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:1a45cbf17f1d27c5",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "BM26-004 Sårbarheter i Microsoft-produkter",
+  "url": "https://www.cert.se/2026/12/sarbarheter-i-microsoft.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:7f5314d5bb942e0a",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "MISP-SE öppnar dörrarna för privat sektor",
+  "url": "https://www.cert.se/2026/12/misp-oppnar-for-privat-sektor.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:a657419579720139",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-08",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Patchtisdag december 2026",
+  "url": "https://www.cert.se/2026/12/patchtisdag-december-2026.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:92e8a1b420ca4544",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "MOD works with industry to ensure supply chain is cyber secure",
+  "url": "https://www.gov.uk/government/news/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure",
+  "summary": "Experts are encouraging more suppliers to engage with the Defence Cyber Certification (DCC) scheme.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncscuk:680ea01dc101f7d6",
+  "source": "ncscuk",
+  "sourceName": "NCSC UK",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+  "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+  "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "europol:614d438e42fc9600",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "New EU-wide system helps police identify suspects known across borders",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/new-eu-wide-system-helps-police-identify-suspects-known-across-borders",
+  "summary": "Today marks the launch of the European Police Record Index System (EPRIS), a new tool enabling law enforcement authorities across the European Union to search the police record indexes of other Member States in a single search.Enabled by Europol, the system replaces the need for time-consuming manual requests to individual Member States to establish whether they hold police records on...",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": []
+ },
+ {
+  "id": "europol:57514ba94758efbf",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Global efforts intensify: Project MEDUSA steps up action against drug-facilitated sexual abuse",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/global-efforts-intensify-project-medusa-steps-action-against-drug-facilitated-sexual-abuse",
+  "summary": "Investigators from 11 countries joined forces at Europol’s headquarters in The Hague for an operational week targeting drug-facilitated sexual abuse (DFSA). The action days triggered 24 potential new investigations.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "consilium:105246a072f928f1",
+  "source": "consilium",
+  "sourceName": "EU:n neuvosto",
+  "official": false,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries on restrictive measures to combat terrorism",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-on-restrictive-measures-to-combat-terrorism/",
+  "summary": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2605 of 23 November 2026 amending Decision (CFSP) 2026/455 on restrictive measures to combat terrorism.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "lsm:0c36a01c88e6028d",
+  "source": "lsm",
+  "sourceName": "LSM",
+  "official": false,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Latvia to check all vehicles entering from Russia",
+  "url": "https://eng.lsm.lv/article/economy/transport/09.12.2026-latvia-to-check-all-vehicles-entering-from-russia.a675325/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "summary": "Following a proposal from the Ministry of the Interior, the government is introducing enhanced border control measures on the Latvian-Russian border, instructing the relevant authorities to prioritise security checks, the Ministry announced on December 8.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "svt:9e438650917088d4",
+  "source": "svt",
+  "sourceName": "SVT",
+  "official": false,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Miun-student häktad – misstänks för grov terrorfinansiering",
+  "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/miun-student-haktad-misstanks-for-grov-terrorfinansiering",
+  "summary": "Mannen som häktats i Sundsvalls tingsrätt misstänkt för finansiering av islamistisk terrorverksamhet nekar till brott. Det säger hans försvarare, advokat Staffan Blyberg till SVT. Mannen studerade på Mittuniversitetet under tiden som den misstänkta grova brottsligheten ska ha pågått.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "dr:e4190e7a16df111f",
+  "source": "dr",
+  "sourceName": "DR",
+  "official": false,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "Mand sigtet for spionage for Iran i Storbritannien",
+  "url": "https://www.dr.dk/nyheder/seneste/mand-sigtet-spionage-iran-i-storbritannien",
+  "summary": "",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "valtiot",
+   "vahva"
+  ]
+ },
+ {
+  "id": "dr:4124e3fbe2620405",
+  "source": "dr",
+  "sourceName": "DR",
+  "official": false,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-10T05:42:12+02:00",
+  "title": "To personer sigtet for russisk spionage i Letland",
+  "url": "https://www.dr.dk/nyheder/seneste/personer-sigtet-russisk-spionage-i-letland",
+  "summary": "",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ }
+]
