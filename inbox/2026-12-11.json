@@ -1,0 +1,212 @@
+[
+ {
+  "id": "raja:9cdf13fde90d5e8b",
+  "source": "raja",
+  "sourceName": "Rajavartiolaitos",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Rajavartiolaitos on paljastanut poikkeuksellisen laajan kansalaisuusvilpin Suomessa",
+  "url": "https://raja.fi/-/rajavartiolaitos-on-paljastanut-poikkeuksellisen-laajan-kansalaisuusvilpin-suomessa",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "pm:f6f806ccd384aaa9",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Puolustusministeri Häkkänen: Kaksi uutta suomalaisyritystä Naton DIANA-innovaatioaloitteen ohjelmaan",
+  "url": "https://defmin.fi/-/puolustusministeri-hakkanen-kaksi-uutta-suomalaisyritysta-naton-diana-innovaatioaloitteen-ohjelmaan",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "pm:5864c9202ad21810",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Suomi ja Etelä-Korea syventävät tiede- ja kehittämisyhteistyötä",
+  "url": "https://defmin.fi/-/suomi-ja-etela-korea-syventavat-tiede-ja-kehittamisyhteistyota",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:0c996c452d13520e",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Microsoft .NET Frameworkin kriittistä NemesIIS-haavoittuvuutta käytetään hyökkäyksissä, tietomurtoja myös Suomessa",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/varoitus-2026-2?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "Kyberturvallisuuskeskus on saanut useita ilmoituksia Microsoft .NET Frameworkin kriittisen haavoittuvuuden aktiivisesta hyväksikäytöstä Suomessa. Haavoittuvuuden avulla tunnistautumaton hyökkääjä voi suorittaa haluamaansa koodia IIS-palvelimella. Hyväksikäyttöä on havaittu laajasti eri puolilla maailmaa ja Suomessa. Kehotamme organisaatioita asentamaan Microsoftin joulukuun .NET Framework -tietoturvapäivitykset viipymättä ja tarkastamaan, onko haavoittuvia palvelimia jo käytetty tietomurtoihin.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:0381f426243b7a38",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Cisco Secure Email Gateway -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-45?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "Cisco on julkaissut korjauksen Cisco Secure Email Gateway -sähköpostin suojauslaitteen kriittiseen haavoittuvuuteen. Tunnistautumaton etähyökkääjä voi käyttää haavoittuvuutta suorittaakseen komentoja laitteen käyttöjärjestelmässä pääkäyttäjän (root) oikeuksin. Hyökkäykseen riittää muokattu sähköpostiviesti, joka kulkee laitteen läpi. Ciscon mukaan haavoittuvuutta hyväksikäytetään aktiivisesti. Kyberturvallisuuskeskus suosittelee varmistamaan välittömästi, että laitteen Anti-Spam-moottori on päi…",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:91a4efd2f3705fad",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "F5 BIG-IP APM -tuotteessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-44?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "F5 on julkaissut korjaukset BIG-IP Access Policy Manager (APM) -pääsynhallintatuotteen kriittiseen haavoittuvuuteen (CVE-2026-145717). Haavoittuvuuden avulla tunnistautumaton etähyökkääjä voi suorittaa koodia BIG-IP-laitteella, jos APM on käytössä ja siihen on määritetty VDI-profiili (Virtual Desktop Infrastructure). F5:n mukaan haavoittuvuutta on hyväksikäytetty. Kyberturvallisuuskeskus suosittelee asentamaan korjaukset välittömästi ja tarkistamaan, onko laitteeseen jo murtauduttu.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:a6e7ff549a86c8a1",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Kritisk sårbarhet i F5 BIG-IP APM",
+  "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-f5.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:f908414ff3cd2250",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-09",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Sårbarhet i Cisco AsyncOS",
+  "url": "https://www.cert.se/2026/12/sarbarhet-i-cisco-asyncos.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certlv:6147f4f63f813db6",
+  "source": "certlv",
+  "sourceName": "CERT.LV",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Latvia and Canada strengthen cybersecurity cooperation: CERT.LV shares expertise at international forum in Ottawa",
+  "url": "https://cert.lv/en/2026/12/latvia-and-canada-strengthen-cybersecurity-cooperation-cert-lv-shares-expertise-at-international-forum-in-ottawa",
+  "summary": "A CERT.LV delegation has concluded an intensive working visit to Canada, participating in the international cybersecurity forum INCYBER Forum Canada 2026 and meeting with Canada's leading cybersecurity and defence institutions.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:5a1fb1f576b915b0",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
+  "url": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
+  "summary": "The RAF's Typhoon fighter jet fleet will remain ready to fly, fight and defend the UK for the next decade under a new £3.85 billion contract.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:49b5d88d92d54fd1",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+  "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+  "summary": "Autonomous aircraft which will accompany the Army's Apache helicopters are receiving £27 million investment today, as Anduril UK is confirmed as the industry partner for Project NYX.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": []
+ },
+ {
+  "id": "europol:707b8dfc541e5978",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Major Europol-coordinated operation dismantles hazardous waste trafficking network across Europe",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/major-europol-coordinated-operation-dismantles-hazardous-waste-trafficking-network-across-europe",
+  "summary": "The organised crime network, encompassing over 60 persons, structured as a hierarchical pyramid led by Polish nationals, operated across nine EU Member States, including Austria, Czechia, Germany, Netherlands, Latvia, Lithuania, Romania, Slovakia, and Sweden. The network illicitly profited by exploiting fraudulent documentation to disguise illegal waste disposal within Poland, causing severe environmental damage - including soil and groundwater contamination, air...",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "lrt:181144a41a60fe3c",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Russian attack destroys Lithuanian-owned cardboard factory in Ukraine",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3140125/russian-attack-destroys-lithuanian-owned-cardboard-factory-in-ukraine",
+  "summary": "A Russian missile and drone attack overnight December 10 completely destroyed a corrugated cardboard factory owned by Lithuanian paper and packaging group Grigeo Group in northern Ukraine, the company said Thursday.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:34456169c8a317d1",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Baltics and Poland urge NATO to shoot down missiles over Ukraine. Would it work?",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work",
+  "summary": "NATO has become accustomed to a new reality of near-constant drone threats. But after three Russian cruise missiles landed in Poland in November, calls have resurfaced for NATO to shoot down missiles over Ukraine. But what would that actually mean in practice?",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "nfp:ee6a4b9d524fd0d8",
+  "source": "nfp",
+  "sourceName": "Notes from Poland",
+  "official": false,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-11T05:42:12+02:00",
+  "title": "Poland detains Ukrainian teen in operation targeting Russian spy network in EU and Ukraine",
+  "url": "https://notesfrompoland.com/2026/12/10/poland-detains-ukrainian-teen-in-operation-targeting-russian-spy-network-in-eu-and-ukraine/",
+  "summary": "A joint Polish-Ukrainian operation has sought to break up the cell, which was tasked with acts of sabotage and terrorism.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ }
+]
