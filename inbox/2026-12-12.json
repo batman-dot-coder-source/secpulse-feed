@@ -1,0 +1,336 @@
+[
+ {
+  "id": "pst:53f82f8d17f6e3a4",
+  "source": "pst",
+  "sourceName": "PST",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "PST oppretter ny kontrasabotasjeenhet",
+  "url": "https://www.pst.no/pst-oppretter-ny-kontrasabotasjeenhet/",
+  "summary": "The post PST oppretter ny kontrasabotasjeenhet appeared first on pst.no .",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "pm:aebb06a0138a7e88",
+  "source": "pm",
+  "sourceName": "Puolustusministeriö",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Puolustusministeri Häkkänen: Vapaaehtoinen maanpuolustustyö on arvokas osa Suomen turvallisuutta",
+  "url": "https://defmin.fi/-/puolustusministeri-hakkanen-vapaaehtoinen-maanpuolustustyo-on-arvokas-osa-suomen-turvallisuutta",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "fm:d7dcac4a01eaa2d8",
+  "source": "fm",
+  "sourceName": "Försvarsmakten",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Nya specialistofficerare stärker Försvarsmaktens förmåga",
+  "url": "https://www.mynewsdesk.com/se/forsvarsmakten/pressreleases/nya-specialistofficerare-staerker-foersvarsmaktens-foermaaga-3487966",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "fm:63956fd6a7175e74",
+  "source": "fm",
+  "sourceName": "Försvarsmakten",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Stridsflyg lyfter med förnybart drivmedel",
+  "url": "https://www.mynewsdesk.com/se/forsvarsmakten/pressreleases/stridsflyg-lyfter-med-foernybart-drivmedel-3487181",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "mil:616611208b1919ea",
+  "source": "mil",
+  "sourceName": "Viron puolustusvoimat",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Estonian Division-led multinational exercise Pikne 2026 concludes",
+  "url": "https://mil.ee/en/news/estonian-division-led-multinational-exercise-pikne-2026-concludes/",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ncsc:725c20ad1b768e90",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 50/2026",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-502026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "Microsoft .NET Frameworkin haavoittuvuutta käytetään aktiivisesti hyväksi tietomurtoihin myös Suomessa. Tuotteet on päivitettävä viipymättä ja samalla tarkistettava mahdollisen tietomurron jäljet. Julkaisimme haavoittuvuudesta varoituksen. Tällä viikolla muistutamme myös kvanttiturvallisen salauksen käyttöönotosta ja uudesta tekoälyselvityksestä.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": []
+ },
+ {
+  "id": "ncsc:8ca3b27b56227fe0",
+  "source": "ncsc",
+  "sourceName": "Kyberturvallisuuskeskus",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Microsoft IIS -verkkopalvelimessa kriittinen ja aktiivisesti hyväksikäytetty haavoittuvuus",
+  "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-46?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+  "summary": "Microsoft on julkaissut poikkeuksellisen päivityksen IIS-verkkopalvelimen aktiivisesti hyväksikäytettyyn haavoittuvuuteen. Tunnistautumaton etähyökkääjä voi ohittaa sovelluksen pääsynrajoitukset ja suorittaa koodia palvelimella, joissa on käytössä ASP.NET Forms -tunnistautuminen. Kyberturvallisuuskeskus suosittelee päivittämään IIS-palvelimet ja käynnistämään ne uudelleen välittömästi, myös jos NemesIIS-korjaus (CVE-2026-142748) on jo asennettu. Uusi myös ASP.NET machine key -avaimet kaikilla p…",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:f124f6d0a6e7136d",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Allvarlig sårbarhet i Microsoft IIS",
+  "url": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-microsoft-iis.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:5109055e793b42e7",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "NCSC – CERT-SE veckobrev v.50",
+  "url": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:ecc129942306b450",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Allvarlig sårbarhet i PAN-OS och Panorama",
+  "url": "https://www.cert.se/2026/12/allvarlig-sarbarhet-i-pan-os-och-panorama.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certse:2fd20b0f5808195c",
+  "source": "certse",
+  "sourceName": "CERT-SE",
+  "official": true,
+  "published": "2026-12-10",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Kritisk sårbarhet i FortiManager och FortiAnalyzer",
+  "url": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-fortimanager-och-fortianalyzer.html",
+  "summary": "",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "certpl:2a34a3079a54e658",
+  "source": "certpl",
+  "sourceName": "CERT Polska",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Podatności w oprogramowaniu CAPEv2",
+  "url": "https://cert.pl/posts/2026/12/CVE-2026-132225/",
+  "summary": "W oprogramowaniu CAPEv2 wykryto 2 podatności typu Path Traversal (CVE-2026-132225 oraz CVE-2026-132226)",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "ukmod:c351d3325b8d103e",
+  "source": "ukmod",
+  "sourceName": "Britannian puolustusministeriö",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "UK joins nine other nations in Norway to discuss space security",
+  "url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security",
+  "summary": "Combined Space Operations Initiative partners met in Oslo, Norway, to enhance space security.",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "euvsdisinfo:bf41b3ae7eea2cd0",
+  "source": "euvsdisinfo",
+  "sourceName": "EUvsDisinfo",
+  "official": true,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Putin’s Direct Line: scripted questions, familiar false claims",
+  "url": "https://euvsdisinfo.eu/putins-direct-line-scripted-questions-familiar-false-claims/",
+  "summary": "From promises of victory to claims of Western aggression, Putin’s annual Q&amp;A used familiar manipulation tactics to justify continuing the war. The post Putin’s Direct Line: scripted questions, familiar false claims appeared first on EUvsDisinfo .",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "europol:46a00d93c092f4dc",
+  "source": "europol",
+  "sourceName": "Europol",
+  "official": true,
+  "published": null,
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Europol leads major Referral Action Day against online hate speech across Europe",
+  "url": "https://www.europol.europa.eu/media-press/newsroom/news/europol-leads-major-referral-action-day-against-online-hate-speech-across-europe",
+  "summary": "Europol, in collaboration with national authorities from 12 countries, this week conducted a Referral Action Day (RAD) targeting illegal online hate speech, including racism, xenophobia, antisemitism, anti-Muslim rhetoric, and hate speech based on sexual orientation, gender identity, disability, and other protected characteristics.This operation, co-led by Belgium and Ireland, builds on Europol’s ongoing efforts to combat the spread of violent extremist...",
+  "categoryHints": [],
+  "flags": []
+ },
+ {
+  "id": "yle:f4d186f7d4925e15",
+  "source": "yle",
+  "sourceName": "Yle",
+  "official": false,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Venäjän ja Norjan ulkoministerit keskustelivat Norjan sabotaasivaroituksen jälkeen",
+  "url": "https://yle.fi/a/74-20262023?origin=rss",
+  "summary": "",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva",
+   "venaja"
+  ]
+ },
+ {
+  "id": "yle-news:78348b1d5c0278d1",
+  "source": "yle-news",
+  "sourceName": "Yle News",
+  "official": false,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Finland again restricts sea and airspace in eastern Gulf",
+  "url": "https://yle.fi/a/74-20261862?origin=rss",
+  "summary": "The move aimed to protect the public and thwart any stray drones.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "err:90ea058f088b541e",
+  "source": "err",
+  "sourceName": "ERR News",
+  "official": false,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Russian border closure causing problems for Setomaa businesses",
+  "url": "https://news.err.ee/1610222023/russian-border-closure-causing-problems-for-setomaa-businesses",
+  "summary": "The closure of road border crossings between Estonia and Russia has put businesses in Setomaa in a difficult position as they have until now relied on workers from across the border.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "lrt:3a5b4c18194474bd",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Lithuania to seek additional measures for safer skies during EU presidency",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3141310/lithuania-to-seek-additional-measures-for-safer-skies-during-eu-presidency",
+  "summary": "Lithuania will seek additional measures to strengthen regional airspace security and defence during its presidency of the Council of the European Union, Prime Minister Mindaugas Sinkevičius said on Friday.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ },
+ {
+  "id": "lrt:4e4e627c711f8430",
+  "source": "lrt",
+  "sourceName": "LRT",
+  "official": false,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Lithuania sees no change in border crossings after Estonia closes Russian border, PM says",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3141256/lithuania-sees-no-change-in-border-crossings-after-estonia-closes-russian-border-pm-says",
+  "summary": "Lithuania has seen no significant changes in border crossings following Estonia's closure of its border with Russia, Prime Minister Mindaugas Sinkevičius said on Friday.",
+  "categoryHints": [
+   "maahantulo"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "nrk:1e35960b516f37b2",
+  "source": "nrk",
+  "sourceName": "NRK",
+  "official": false,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Flyrestriksjoner i Finskebukta",
+  "url": "https://www.nrk.no/nyheter/flyrestriksjoner-i-finskebukta-1.18095869",
+  "summary": "Det finske forsvaret innførte restriksjoner i luftrommet øst i Finskebukta natt til fredag. Det opplyser finske myndigheter, melder allmennkringkasteren YLE. Også til sjøs ble det satt begrensninger. Hensikten var å sikre luftrommet slik at man kunne bekjempe droner, ifølge forsvaret. Flere ganger tidligere i høst har forsvaret innført restriksjoner i området. Bakgrunnen er fare for at ukrainske droner som er sendt mot Russland skal havne på avveie i Finland, melder YLE. I den russiske regionen…",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "tagesschau:1aa1a692885b9e88",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Russische Teams werden von Sportwettbewerben in EU verbannt",
+  "url": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
+  "summary": "Die neuen EU-Sanktionen gegen Russland treffen jetzt auch den Sport. Russische Mannschaften dürfen künftig nicht mehr bei Wettbewerben in der EU antreten. Für Einzelsportler soll es Ausnahmen geben.",
+  "categoryHints": [
+   "painostus"
+  ],
+  "flags": [
+   "venaja"
+  ]
+ },
+ {
+  "id": "tagesschau:2e8757c80c41e4ab",
+  "source": "tagesschau",
+  "sourceName": "Tagesschau",
+  "official": false,
+  "published": "2026-12-11",
+  "firstSeen": "2026-12-12T05:41:12+02:00",
+  "title": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
+  "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
+  "summary": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
+  "categoryHints": [
+   "sabotaasi"
+  ],
+  "flags": [
+   "vahva"
+  ]
+ }
+]
